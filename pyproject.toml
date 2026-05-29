@@ -1,0 +1,7 @@
+[project]
+name = "poc"
+version = "1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pwntools==4.15.0",
+]
