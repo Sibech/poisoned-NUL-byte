@@ -36,19 +36,17 @@ void print_menu() {
 }
 
 int readint() {
-    char input[16];
+    int value;
 
     printf("> ");
     fflush(stdout);
 
-    fgets(input, sizeof(input), stdin);
-
-    if (!input) {
-        perror("fgets");
+    if (scanf("%d", &value) != 1) {
+        perror("scanf");
         exit(1);
     }
 
-    return atoi(input);
+    return value;
 }
 
 void malloc_chunk() {
